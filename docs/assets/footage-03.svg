@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <defs>
+    <linearGradient id="mist" x2="0" y2="1">
+      <stop stop-color="#171617"/>
+      <stop offset=".55" stop-color="#260b0c"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <radialGradient id="red-glow">
+      <stop stop-color="#751313" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#220707" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="film">
+      <feTurbulence type="fractalNoise" baseFrequency=".65" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 .12 0"/>
+    </filter>
+    <filter id="blur"><feGaussianBlur stdDeviation="17"/></filter>
+  </defs>
+  <rect width="960" height="600" fill="url(#mist)"/>
+  <ellipse cx="492" cy="357" rx="385" ry="195" fill="url(#red-glow)"/>
+  <path d="M0 0h960L815 80 690 120 593 61 480 127 371 74 244 124 105 85 0 132z" fill="#171516"/>
+  <path d="M0 435q180-79 359 1t327 0q153-60 274 3v161H0z" fill="#090808"/>
+  <g opacity=".45" filter="url(#blur)" fill="#6d1818">
+    <ellipse cx="493" cy="394" rx="150" ry="68"/>
+    <ellipse cx="489" cy="270" rx="65" ry="102"/>
+  </g>
+  <path d="M453 177q39-49 77 0l31 42 21 166-43 92H423l-43-92 21-166z" fill="#030303"/>
+  <path d="M434 204 409 392m149-188 27 188M450 454l-36 145m111-145 34 145" fill="none" stroke="#020202" stroke-width="42"/>
+  <ellipse cx="466" cy="202" rx="8" ry="3.5" fill="#eff3ed"/>
+  <ellipse cx="514" cy="202" rx="8" ry="3.5" fill="#eff3ed"/>
+  <ellipse cx="466" cy="202" rx="22" ry="11" fill="#e9fff0" opacity=".16" filter="url(#blur)"/>
+  <ellipse cx="514" cy="202" rx="22" ry="11" fill="#e9fff0" opacity=".16" filter="url(#blur)"/>
+  <path d="M75 143v34m-17-17h34M838 476v34m-17-17h34" stroke="#cfc8c0" opacity=".46" stroke-width="2"/>
+  <rect width="960" height="600" filter="url(#film)" opacity=".5"/>
+</svg>

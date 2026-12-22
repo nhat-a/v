@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Hollow Stalker Resource Pack",
+    "description": "The Hollow Stalker's shadowy form, animations, and sounds.",
+    "uuid": "aca80f91-3b96-437b-afcb-f4818a8f2a1c",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 32]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "bf8950d0-1074-4db7-af77-5d3c9565e19b",
+      "version": [1, 0, 0]
+    }
+  ]
+}

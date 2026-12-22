@@ -1,0 +1,18 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:structure_template_feature": {
+    "description": {
+      "identifier": "anomaly:abandoned_watchtower_feature"
+    },
+    "structure_name": "anomaly:abandoned_watchtower",
+    "adjustment_radius": 4,
+    "facing_direction": "random",
+    "ground_level": 0,
+    "constraints": {
+      "grounded": {},
+      "leveled": {
+        "max_steepness": 4
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "anomaly:fog_phantom",
+      "materials": {
+        "default": "entity_alphatest",
+        "eyes": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/fog_phantom"
+      },
+      "geometry": {
+        "default": "geometry.anomaly.fog_phantom"
+      },
+      "animations": {
+        "twitch": "animation.anomaly.fog_phantom.twitch",
+        "crawl": "animation.anomaly.fog_phantom.crawl",
+        "lunge": "animation.anomaly.fog_phantom.lunge",
+        "frozen": "animation.anomaly.fog_phantom.frozen",
+        "behavior": "controller.animation.anomaly.behavior"
+      },
+      "scripts": {
+        "pre_animation": [
+          "variable.mode = query.property('anomaly:mode');"
+        ],
+        "animate": [
+          "behavior"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.anomaly",
+        "controller.render.anomaly_eyes"
+      ]
+    }
+  }
+}

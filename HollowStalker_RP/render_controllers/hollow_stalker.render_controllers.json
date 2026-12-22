@@ -1,0 +1,18 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.hollow_stalker": {
+      "geometry": "Geometry.default",
+      "materials": [{ "*": "Material.default" }],
+      "textures": ["Texture.default"],
+      "part_visibility": [{ "eyes": false }]
+    },
+    "controller.render.hollow_stalker_eyes": {
+      "geometry": "Geometry.default",
+      "materials": [{ "*": "Material.eyes" }],
+      "textures": ["Texture.default"],
+      "ignore_lighting": true,
+      "part_visibility": [{ "*": false }, { "eyes": true }]
+    }
+  }
+}

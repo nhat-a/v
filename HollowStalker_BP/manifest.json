@@ -1,0 +1,34 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Hollow Stalker Behavior Pack",
+    "description": "A shadow that watches, freezes, and hunts.",
+    "uuid": "bf8950d0-1074-4db7-af77-5d3c9565e19a",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 32]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "38b605b2-2be1-4255-bb7c-f272f2f2a786",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "5dd3324d-fd05-46cd-bf8c-8969a4990c74",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "aca80f91-3b96-437b-afcb-f4818a8f2a1c",
+      "version": [1, 0, 0]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.14.0"
+    }
+  ]
+}

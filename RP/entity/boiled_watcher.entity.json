@@ -1,0 +1,37 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "anomaly:boiled_watcher",
+      "materials": {
+        "default": "entity_alphatest",
+        "eyes": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/boiled_watcher"
+      },
+      "geometry": {
+        "default": "geometry.anomaly.boiled_watcher"
+      },
+      "animations": {
+        "twitch": "animation.anomaly.boiled_watcher.twitch",
+        "crawl": "animation.anomaly.boiled_watcher.crawl",
+        "lunge": "animation.anomaly.boiled_watcher.lunge",
+        "frozen": "animation.anomaly.boiled_watcher.frozen",
+        "behavior": "controller.animation.anomaly.behavior"
+      },
+      "scripts": {
+        "pre_animation": [
+          "variable.mode = query.property('anomaly:mode');"
+        ],
+        "animate": [
+          "behavior"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.anomaly",
+        "controller.render.anomaly_eyes"
+      ]
+    }
+  }
+}

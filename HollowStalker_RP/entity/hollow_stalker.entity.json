@@ -1,0 +1,37 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "hollow:hollow_stalker",
+      "materials": {
+        "default": "entity_alphatest",
+        "eyes": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/hollow_stalker"
+      },
+      "geometry": {
+        "default": "geometry.hollow_stalker"
+      },
+      "animations": {
+        "twitch": "animation.hollow_stalker.twitch",
+        "scuttle": "animation.hollow_stalker.scuttle"
+      },
+      "sound_effects": {
+        "footstep": "hollow.twitch_step"
+      },
+      "scripts": {
+        "animate": [
+          "twitch",
+          {
+            "scuttle": "query.is_moving"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.hollow_stalker",
+        "controller.render.hollow_stalker_eyes"
+      ]
+    }
+  }
+}

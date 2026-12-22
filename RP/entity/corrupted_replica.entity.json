@@ -1,0 +1,37 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "anomaly:corrupted_replica",
+      "materials": {
+        "default": "entity_alphatest",
+        "eyes": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/corrupted_replica"
+      },
+      "geometry": {
+        "default": "geometry.anomaly.corrupted_replica"
+      },
+      "animations": {
+        "twitch": "animation.anomaly.corrupted_replica.twitch",
+        "crawl": "animation.anomaly.corrupted_replica.crawl",
+        "lunge": "animation.anomaly.corrupted_replica.lunge",
+        "frozen": "animation.anomaly.corrupted_replica.frozen",
+        "behavior": "controller.animation.anomaly.behavior"
+      },
+      "scripts": {
+        "pre_animation": [
+          "variable.mode = query.property('anomaly:mode');"
+        ],
+        "animate": [
+          "behavior"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.anomaly",
+        "controller.render.anomaly_eyes"
+      ]
+    }
+  }
+}

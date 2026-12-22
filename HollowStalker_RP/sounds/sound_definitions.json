@@ -1,0 +1,55 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "hollow.ambient": {
+      "category": "ambient",
+      "sounds": [
+        {
+          "name": "sounds/horror/i_see_you",
+          "volume": 0.8,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "hollow.laugh": {
+      "category": "ambient",
+      "sounds": [
+        {
+          "name": "sounds/horror/laughing",
+          "volume": 0.7,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "hollow.twitch_step": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/horror/twitch_step",
+          "volume": 0.9,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "hollow.chase": {
+      "category": "music",
+      "sounds": [
+        {
+          "name": "sounds/horror/chase",
+          "volume": 0.75,
+          "stream": true
+        }
+      ]
+    },
+    "hollow.jumpscare": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/horror/jumpscare",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    }
+  }
+}

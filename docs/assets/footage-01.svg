@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1">
+      <stop stop-color="#252020"/>
+      <stop offset=".48" stop-color="#100e0e"/>
+      <stop offset="1" stop-color="#030303"/>
+    </linearGradient>
+    <radialGradient id="fog">
+      <stop stop-color="#542121" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#080606" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 .11 0"/>
+    </filter>
+  </defs>
+  <rect width="960" height="600" fill="url(#wall)"/>
+  <path d="M0 0h960L795 100 745 410 960 600H0l208-175 2-292z" fill="#171414"/>
+  <path d="M210 130 480 74l270 56-23 348-247 65-267-66z" fill="#090909" stroke="#382c29" stroke-width="8"/>
+  <ellipse cx="480" cy="370" rx="322" ry="180" fill="url(#fog)"/>
+  <path d="M447 188q33-38 66 0l38 35 15 181-51 63h-72l-51-63 15-181z" fill="#030303"/>
+  <path d="M452 209 480 196l28 13" fill="none" stroke="#1b1716" stroke-width="11"/>
+  <ellipse cx="462" cy="217" rx="7" ry="3" fill="#f3f5e9" filter="url(#grain)"/>
+  <ellipse cx="498" cy="217" rx="7" ry="3" fill="#f3f5e9" filter="url(#grain)"/>
+  <path d="M418 273 362 442m180-169 57 169M445 441l-28 139m99-139 28 139" fill="none" stroke="#070707" stroke-width="37"/>
+  <rect width="960" height="600" filter="url(#grain)" opacity=".42"/>
+  <path d="M0 44h960M0 547h960" stroke="#d7d0c8" opacity=".06" stroke-width="2"/>
+</svg>

@@ -1,0 +1,41 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "anomaly.drone": {
+      "category": "ambient",
+      "sounds": [
+        {
+          "name": "sounds/anomaly/cave_drone",
+          "volume": 0.65
+        }
+      ]
+    },
+    "anomaly.static": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/anomaly/static_burst",
+          "volume": 0.75
+        }
+      ]
+    },
+    "anomaly.shriek": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/anomaly/jumpscare_shriek",
+          "volume": 1.0
+        }
+      ]
+    },
+    "anomaly.whisper": {
+      "category": "ambient",
+      "sounds": [
+        {
+          "name": "sounds/anomaly/whisper",
+          "volume": 0.6
+        }
+      ]
+    }
+  }
+}

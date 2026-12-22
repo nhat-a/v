@@ -1,0 +1,54 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "The Anomaly & Ruins Collection BP",
+    "description": "Five hostile anomalies, three haunted structures, and the encounter engine.",
+    "uuid": "68896c8c-002a-543f-9391-3cd9019b713b",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      50
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "0b321d60-71d7-5025-8181-9698b46e4e65",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "ad41b4bd-fc73-52de-8b37-7d9aa5cebe95",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "70d93e84-b3dd-5709-a2b3-347a41bce36c",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.16.0"
+    }
+  ]
+}

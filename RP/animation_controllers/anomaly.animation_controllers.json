@@ -1,0 +1,50 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.anomaly.behavior": {
+      "initial_state": "stalking",
+      "states": {
+        "stalking": {
+          "animations": [
+            "twitch"
+          ],
+          "transitions": {
+            "frozen": "query.property('anomaly:mode') == 1",
+            "lunging": "query.property('anomaly:mode') == 2",
+            "scuttling": "query.is_moving"
+          }
+        },
+        "scuttling": {
+          "animations": [
+            "crawl"
+          ],
+          "transitions": {
+            "frozen": "query.property('anomaly:mode') == 1",
+            "lunging": "query.property('anomaly:mode') == 2",
+            "stalking": "!query.is_moving"
+          }
+        },
+        "frozen": {
+          "animations": [
+            "frozen"
+          ],
+          "transitions": {
+            "lunging": "query.property('anomaly:mode') == 2",
+            "stalking": "query.property('anomaly:mode') == 0"
+          }
+        },
+        "lunging": {
+          "animations": [
+            "lunge",
+            "twitch"
+          ],
+          "transitions": {
+            "frozen": "query.property('anomaly:mode') == 1",
+            "stalking": "query.property('anomaly:mode') == 0 && !query.is_moving",
+            "scuttling": "query.property('anomaly:mode') == 0 && query.is_moving"
+          }
+        }
+      }
+    }
+  }
+}

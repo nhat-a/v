@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "The Anomaly & Ruins Collection RP",
+    "description": "Analog-horror entity skins, models, animations, and procedural sound.",
+    "uuid": "70d93e84-b3dd-5709-a2b3-347a41bce36c",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      50
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "402406c8-46b9-53bc-9d23-bec00ce69ec7",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

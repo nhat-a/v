@@ -1,0 +1,37 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "anomaly:threshold_entity",
+      "materials": {
+        "default": "entity_alphatest",
+        "eyes": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/threshold_entity"
+      },
+      "geometry": {
+        "default": "geometry.anomaly.threshold_entity"
+      },
+      "animations": {
+        "twitch": "animation.anomaly.threshold_entity.twitch",
+        "crawl": "animation.anomaly.threshold_entity.crawl",
+        "lunge": "animation.anomaly.threshold_entity.lunge",
+        "frozen": "animation.anomaly.threshold_entity.frozen",
+        "behavior": "controller.animation.anomaly.behavior"
+      },
+      "scripts": {
+        "pre_animation": [
+          "variable.mode = query.property('anomaly:mode');"
+        ],
+        "animate": [
+          "behavior"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.anomaly",
+        "controller.render.anomaly_eyes"
+      ]
+    }
+  }
+}

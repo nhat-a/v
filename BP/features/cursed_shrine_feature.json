@@ -1,0 +1,15 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:structure_template_feature": {
+    "description": {
+      "identifier": "anomaly:cursed_shrine_feature"
+    },
+    "structure_name": "anomaly:cursed_shrine",
+    "adjustment_radius": 4,
+    "facing_direction": "random",
+    "ground_level": 0,
+    "constraints": {
+      "grounded": {}
+    }
+  }
+}

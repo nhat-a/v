@@ -1,0 +1,29 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:structure_template_feature": {
+    "description": {
+      "identifier": "anomaly:liminal_backroom_vault_feature"
+    },
+    "structure_name": "anomaly:liminal_backroom_vault",
+    "adjustment_radius": 4,
+    "facing_direction": "random",
+    "ground_level": 0,
+    "constraints": {
+      "block_intersection": {
+        "block_allowlist": [
+          "minecraft:air",
+          "minecraft:stone",
+          "minecraft:deepslate",
+          "minecraft:tuff",
+          "minecraft:gravel",
+          "minecraft:dirt",
+          "minecraft:dripstone_block",
+          "minecraft:granite",
+          "minecraft:diorite",
+          "minecraft:andesite",
+          "minecraft:calcite"
+        ]
+      }
+    }
+  }
+}
