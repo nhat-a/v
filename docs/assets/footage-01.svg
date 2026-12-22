@@ -1,28 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
   <defs>
-    <linearGradient id="wall" x2="0" y2="1">
-      <stop stop-color="#252020"/>
-      <stop offset=".48" stop-color="#100e0e"/>
+    <linearGradient id="stone" x2="0" y2="1">
+      <stop stop-color="#292421"/>
       <stop offset="1" stop-color="#030303"/>
     </linearGradient>
-    <radialGradient id="fog">
-      <stop stop-color="#542121" stop-opacity=".34"/>
-      <stop offset="1" stop-color="#080606" stop-opacity="0"/>
+    <radialGradient id="ritual">
+      <stop stop-color="#aa150d" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#290605" stop-opacity="0"/>
     </radialGradient>
     <filter id="grain">
-      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/>
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3"/>
       <feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 .11 0"/>
     </filter>
   </defs>
-  <rect width="960" height="600" fill="url(#wall)"/>
-  <path d="M0 0h960L795 100 745 410 960 600H0l208-175 2-292z" fill="#171414"/>
-  <path d="M210 130 480 74l270 56-23 348-247 65-267-66z" fill="#090909" stroke="#382c29" stroke-width="8"/>
-  <ellipse cx="480" cy="370" rx="322" ry="180" fill="url(#fog)"/>
-  <path d="M447 188q33-38 66 0l38 35 15 181-51 63h-72l-51-63 15-181z" fill="#030303"/>
-  <path d="M452 209 480 196l28 13" fill="none" stroke="#1b1716" stroke-width="11"/>
-  <ellipse cx="462" cy="217" rx="7" ry="3" fill="#f3f5e9" filter="url(#grain)"/>
-  <ellipse cx="498" cy="217" rx="7" ry="3" fill="#f3f5e9" filter="url(#grain)"/>
-  <path d="M418 273 362 442m180-169 57 169M445 441l-28 139m99-139 28 139" fill="none" stroke="#070707" stroke-width="37"/>
+  <rect width="960" height="600" fill="url(#stone)"/>
+  <path d="M0 0h960L800 105 770 425 960 600H0l190-174-24-321z" fill="#171414"/>
+  <path d="M160 184 480 85l320 99v284l-320 65-320-65z" fill="#090909" stroke="#382d29" stroke-width="9"/>
+  <ellipse cx="480" cy="420" rx="360" ry="155" fill="url(#ritual)"/>
+  <path d="M308 403h344v45H308zm52-61h240v45H360zm48-54h144v45H408z" fill="#28201e" stroke="#58453c" stroke-width="5"/>
+  <path d="M452 253h56v-54h-56zm-170 146v-66h44v66m308 0v-66h44v66" fill="#100f0f" stroke="#56100d" stroke-width="8"/>
+  <path d="M184 447h140m312 0h140m-426 34h260" fill="none" stroke="#aa1710" stroke-width="5" stroke-dasharray="14 12"/>
+  <g fill="#b9a784">
+    <path d="M232 333h14v-41l-7-16-7 16z"/><path d="M714 333h14v-41l-7-16-7 16z"/>
+  </g>
+  <g fill="#d99848" opacity=".8"><circle cx="239" cy="292" r="13"/><circle cx="721" cy="292" r="13"/></g>
+  <path d="M0 534 190 470l30 130H0zm960 0-190-64-30 130h220z" fill="#030303"/>
   <rect width="960" height="600" filter="url(#grain)" opacity=".42"/>
-  <path d="M0 44h960M0 547h960" stroke="#d7d0c8" opacity=".06" stroke-width="2"/>
 </svg>

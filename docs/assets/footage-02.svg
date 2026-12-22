@@ -1,30 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
   <defs>
-    <linearGradient id="stone" x2="0" y2="1">
-      <stop stop-color="#292321"/>
-      <stop offset="1" stop-color="#050505"/>
+    <linearGradient id="night" x2="0" y2="1">
+      <stop stop-color="#111416"/>
+      <stop offset=".65" stop-color="#181312"/>
+      <stop offset="1" stop-color="#030303"/>
     </linearGradient>
-    <radialGradient id="flame">
-      <stop stop-color="#e84b18" stop-opacity=".92"/>
-      <stop offset=".18" stop-color="#9d2412" stop-opacity=".55"/>
-      <stop offset="1" stop-color="#671008" stop-opacity="0"/>
+    <radialGradient id="fog">
+      <stop stop-color="#6b2820" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#050505" stop-opacity="0"/>
     </radialGradient>
-    <filter id="noise">
-      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3"/>
-      <feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 .12 0"/>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".65" numOctaves="3"/>
+      <feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 .11 0"/>
     </filter>
   </defs>
-  <rect width="960" height="600" fill="url(#stone)"/>
-  <path d="M0 0h960L777 107 756 454 960 600H0l188-148-7-343z" fill="#151211"/>
-  <path d="M275 105h402v396H275z" fill="#050505" stroke="#3a302b" stroke-width="12"/>
-  <path d="M296 127h156v352H296z" fill="#0a0909" stroke="#211c19" stroke-width="5"/>
-  <path d="M475 127h180v352H475z" fill="#080707" stroke="#211c19" stroke-width="5"/>
-  <path d="m440 130 21 3-8 168-25 16zm34 230 20 8-7 108-23-8z" fill="#6c130e" opacity=".7"/>
-  <circle cx="687" cy="322" r="220" fill="url(#flame)"/>
-  <path d="M682 348h18v102h-18z" fill="#42342d"/>
-  <path d="M681 344q-30-28 4-73 7 28 25 36 20 10-1 37z" fill="#b83217"/>
-  <path d="M698 326q-11-22 5-38 4 15 12 20 7 8-1 18z" fill="#ec7a29"/>
-  <path d="M0 508 201 450l51 150H0zm760-56 200 47v101H735z" fill="#030303"/>
-  <rect width="960" height="600" filter="url(#noise)" opacity=".5"/>
-  <path d="M12 72h130m-130 11h65m739 429h75" stroke="#e9e1d8" stroke-opacity=".14" stroke-width="3"/>
+  <rect width="960" height="600" fill="url(#night)"/>
+  <ellipse cx="506" cy="353" rx="408" ry="220" fill="url(#fog)"/>
+  <path d="M0 0h150L90 158 182 294 83 430 170 600H0zm960 0H830l63 158-92 136 101 136-88 170h146z" fill="#060808"/>
+  <g stroke="#080909" stroke-width="24" fill="none">
+    <path d="m52 0 30 180-45 117m868-297-38 201 46 106M183 0l-32 160m625-160 45 178"/>
+  </g>
+  <path d="M333 492V205l57-40h181l56 40v287" fill="#070707" stroke="#382d29" stroke-width="13"/>
+  <path d="M305 218h353M322 330h324M336 432h304M350 170v326m237-326v326" fill="none" stroke="#352a25" stroke-width="14"/>
+  <path d="M374 205v-57h44v57m151 0v-57h44v57M385 263h20v42h-20m167 5h20v42h-20" fill="#171717" stroke="#55463d" stroke-width="6"/>
+  <path d="M468 490V345h24v145m-71 0 47-145 48 145" fill="none" stroke="#5a4a40" stroke-width="11"/>
+  <path d="M0 505q230-80 449 0t511-7v102H0z" fill="#030303"/>
+  <ellipse cx="481" cy="321" rx="15" ry="5" fill="#f3f1e6" opacity=".8"/>
+  <rect width="960" height="600" filter="url(#grain)" opacity=".4"/>
 </svg>
